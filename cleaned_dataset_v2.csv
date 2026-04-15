@@ -1,0 +1,601 @@
+user_id,day,text,score,state
+U201,1,First few days after the layoff. Still feels unreal honestly. I keep thinking HR will call and say it was a mistake.,28.44,1
+U201,2,Told Rohan about it today. He said “take it as a break” but it doesn’t feel like a break at all.,31.12,1
+U201,3,Spent most of the day just scrolling job listings… didn’t apply to anything.,34.89,1
+U201,4,I don’t know why I can’t just sit and apply. It feels heavier than it should.,37.55,1
+U201,5,Mom called. I didn’t tell her yet. Just said work is “fine”.,40.22,1
+U201,6,Sleep is weird lately. I wake up at like 3am and just stare at the ceiling.,44.18,1
+U201,7,Finally told mom. She got quiet for a second… then started suggesting things. Felt worse somehow.,47.63,2
+U201,8,I avoided Rohan’s messages today. Didn’t feel like explaining anything again.,50.11,2
+U201,9,Didn’t leave the house. Not even once. Didn’t feel like it mattered.,53.9,2
+U201,10,I keep thinking I should be doing more but I just… don’t.,56.44,2
+U201,11,Applied to one job today. Took me 3 hours to even start it.,58.02,2
+U201,12,They rejected me within a few hours. That was fast.,60.91,2
+U201,13,It’s starting to feel like maybe I’m just not good enough anymore.,63.88,2
+U201,14,Rohan came over unannounced. I pretended I was busy but I think he noticed.,65.21,2
+U201,15,I don’t really feel like talking to anyone lately.,67.77,2
+U201,16,I skipped dinner. Didn’t feel hungry anyway.,69.9,2
+U201,17,Everything feels kind of flat. Not even sad exactly. Just… empty.,72.44,3
+U201,18,I keep thinking about how things used to be before all this. Feels far away.,74.91,3
+U201,19,I don’t see a clear way out of this right now.,77.12,3
+U201,20,Even applying to jobs feels pointless. Like what’s the point.,79.85,3
+U201,21,Mom keeps checking in. I don’t always pick up anymore.,81.44,3
+U201,22,I stayed in bed most of the day. Didn’t even notice the time passing.,83.77,3
+U201,23,I don’t know how long I can keep pretending I’m “figuring it out.”,85.33,3
+U201,24,There’s this constant weight now. It doesn’t really go away.,87.12,3
+U201,25,I feel like I’ve just… stopped trying somewhere along the way.,89.55,3
+U202,1,It’s been a week since things ended with Aisha. Still feels weird not texting her.,35.22,1
+U202,2,I almost typed her name today out of habit. Stopped midway.,37.88,1
+U202,3,Met Sameer for coffee. He kept trying to distract me. It helped a bit I guess.,34.55,1
+U202,4,Some moments feel okay  then suddenly it hits again out of nowhere.,38.02,1
+U202,5,Saw something that reminded me of her today. Ruined the whole mood.,41.67,1
+U202,6,I keep replaying the last conversation. Wondering what I could’ve said differently.,44.9,1
+U202,7,Slept late again. Nights are the worst honestly.,47.12,2
+U202,8,I feel angry today. Not even sad. Just… irritated at everything.,45.33,1
+U202,9,Ignored a few calls. Didn’t feel like talking.,48.66,2
+U202,10,Sameer dragged me out again. I didn’t want to go but I’m glad I did.,43.21,1
+U202,11,I actually laughed today. Felt strange  like I wasn’t supposed to.,40.88,1
+U202,12,Still miss her though. That hasn’t changed.,42.77,1
+U202,13,Started going for short walks in the evening. Helps clear my head a little.,38.55,1
+U202,14,I’m thinking about things a bit differently now. Not blaming myself as much.,36.22,1
+U202,15,I still have moments where it hurts a lot  but they don’t last as long.,34.77,1
+U202,16,Tried focusing on work today. Actually got through most of it.,30.55,1
+U202,17,I think I’m slowly getting used to the idea that it’s over.,28.33,0
+U202,18,Talked to my sister about it. She said it takes time. She’s probably right.,26.77,0
+U202,19,Some memories still sting but not like before.,25.12,0
+U202,20,I don’t feel great but I don’t feel broken either anymore.,23.88,0
+U202,21,I think I’m starting to feel like myself again at least a little.,21.55,0
+U202,22,There’s still a gap where she used to be but it doesn’t feel unbearable now.,20.12,0
+U202,23,I’m okay today. Not perfect but okay in a real way.,18.77,0
+U202,24,I think I’m moving forward even if it’s slow.,17.55,0
+U202,25,Feels manageable again.,16.88,0
+U203,1,Classes started again and I already feel behind somehow.,26.11,1
+U203,2,Everyone else seems to be keeping up fine. I don’t get how.,29.88,1
+U203,3,I tried studying today but couldn’t focus for more than 20 minutes.,32.77,1
+U203,4,Ended up watching random videos instead. Felt guilty after.,35.22,1
+U203,5,Group project got assigned. I didn’t say much during the discussion.,38.44,1
+U203,6,I feel like I’m just dragging myself through everything.,41.55,1
+U203,7,Didn’t sleep properly again. This is becoming a pattern.,44.88,1
+U203,8,Skipped one lecture today. Told myself I’ll catch up later.,47.33,2
+U203,9,I didn’t catch up.,50.77,2
+U203,10,Things are piling up now. I can feel it.,53.11,2
+U203,11,I keep avoiding opening my notes. It stresses me out.,55.44,2
+U203,12,One good thing — talked to Neha today. That felt normal for a bit.,52.88,2
+U203,13,But the moment I got back everything hit again.,57.12,2
+U203,14,I feel like I’m stuck in this loop of avoiding and then panicking.,60.33,2
+U203,15,Even small tasks feel overwhelming now.,63.55,2
+U203,16,I thought about just taking a break from everything for a while.,66.11,2
+U203,17,But that’ll probably make it worse.,64.77,2
+U203,18,Forced myself to study for an hour today. It wasn’t great but something.,58.44,2
+U203,19,I felt slightly better after that. Not fixed just… less stuck.,55.22,2
+U203,20,Tried again today. Still hard but I didn’t completely avoid it.,52.11,2
+U203,21,I think I’m slowly getting back some control.,48.77,1
+U203,22,Still behind but not spiraling as much.,45.33,1
+U203,23,I had a proper conversation with Neha today. Felt normal again for a bit.,41.88,1
+U203,24,I’m not out of it but I’m not sinking either anymore.,38.44,1
+U203,25,Feels like I can manage this if I keep going slowly.,35.22,1
+U204,1,The house has been quieter since dad left for work in another city. It’s only been a few days but it already feels different.,22.14,0
+U204,2,Mom tries to act normal but I can tell she’s stressed. I don’t really know how to help.,25.66,1
+U204,3,Had dinner alone today because she got home late again. Didn’t feel great.,28.21,1
+U204,4,I thought I’d enjoy the silence but it’s starting to feel heavy instead.,31.78,1
+U204,5,Talked to my friend Kavya on call. That helped for a bit.,29.33,1
+U204,6,But once the call ended it felt even quieter somehow.,33.45,1
+U204,7,I’ve been spending more time in my room lately. Just easier.,36.22,1
+U204,8,Mom asked if I’m okay. I said yeah. Didn’t feel like explaining.,39.1,1
+U204,9,I feel kind of… detached from everything at home.,42.77,1
+U204,10,Skipped going out with friends today. Just didn’t have the energy.,45.88,1
+U204,11,I keep scrolling through old photos. Things felt more… alive before.,48.12,2
+U204,12,Sleep has been weird. I wake up randomly and can’t go back.,51.66,2
+U204,13,I don’t feel like talking much these days.,54.33,2
+U204,14,Kavya texted again. I didn’t reply this time.,57.9,2
+U204,15,I don’t know why I’m pulling away. It’s not like I want to.,60.12,2
+U204,16,Even small conversations feel exhausting now.,63.77,2
+U204,17,I feel like I’m just existing in the house not really living in it.,66.55,2
+U204,18,Mom tried to make dinner together today. I barely engaged.,68.21,2
+U204,19,I can see she’s worried. That makes me feel worse somehow.,70.88,3
+U204,20,I don’t really feel like myself anymore lately.,73.12,3
+U204,21,It’s like everything is muted. Not bad not good. Just flat.,75.66,3
+U204,22,I don’t know when this started getting this heavy.,77.88,3
+U204,23,I feel stuck in this quiet I can’t get out of.,80.44,3
+U204,24,Even when people talk to me it feels distant somehow.,82.77,3
+U204,25,I don’t know how to explain this to anyone.,85.22,3
+U205,1,First week of the internship. Everything feels fast but exciting.,18.22,0
+U205,2,Met a lot of new people today. Hard to remember all the names.,20.11,0
+U205,3,I feel a bit overwhelmed but in a good way I think.,23.88,0
+U205,4,Supervisor gave me my first proper task. Feels serious now.,26.33,1
+U205,5,I keep worrying I’ll mess something up.,29.55,1
+U205,6,Spent extra time double checking everything today.,31.44,1
+U205,7,Got minor feedback. Not bad but I keep overthinking it.,34.21,1
+U205,8,Everyone else seems so confident. I don’t feel that yet.,37.77,1
+U205,9,Stayed late to finish work. Not sure if I needed to.,39.55,1
+U205,10,I feel tired but I can’t relax properly after work.,42.88,1
+U205,11,Skipped dinner because I didn’t feel hungry.,45.12,1
+U205,12,Supervisor pointed out a mistake. It wasn’t huge but it stuck with me.,48.77,2
+U205,13,I keep replaying that moment in my head.,50.55,2
+U205,14,I feel like I’m underperforming even if others say I’m doing okay.,53.21,2
+U205,15,I avoided asking questions today. Didn’t want to look dumb.,55.88,2
+U205,16,Work feels heavier now. Not as exciting as before.,58.33,2
+U205,17,I feel drained even before the day starts.,60.77,2
+U205,18,I think I’m putting too much pressure on myself but I don’t know how to stop.,63.44,2
+U205,19,Took a break today and stepped outside for a bit. That helped.,58.11,2
+U205,20,I talked to a colleague Arjun. Turns out he felt the same when he started.,52.77,2
+U205,21,That made me feel a little less alone in this.,48.66,1
+U205,22,I think I’ve been too harsh on myself honestly.,45.21,1
+U205,23,Today felt lighter. Still stressful but manageable.,41.77,1
+U205,24,I’m starting to get the hang of things slowly.,38.22,1
+U205,25,Not perfect but I feel more stable now than the first week.,35.88,1
+U206,1,Back home after semester break. Feels strange adjusting again.,24.11,1
+U206,2,Parents keep asking about my plans after graduation.,27.55,1
+U206,3,I don’t really have clear answers. That stresses me out.,30.77,1
+U206,4,I keep avoiding that conversation whenever it comes up.,33.44,1
+U206,5,Dad mentioned job applications today. I changed the topic.,36.12,1
+U206,6,I feel like I’m running out of time but not moving forward.,39.66,1
+U206,7,Spent hours online looking at options. Didn’t decide anything.,42.55,1
+U206,8,I feel stuck between too many choices and none at all.,45.33,1
+U206,9,Mom said I seem distracted lately. She’s not wrong.,48.11,2
+U206,10,I didn’t sleep properly last night. Mind wouldn’t slow down.,50.44,2
+U206,11,I feel tired even when I haven’t done much.,52.88,2
+U206,12,I keep thinking I’m falling behind compared to everyone else.,55.22,2
+U206,13,Checked LinkedIn today. Probably shouldn’t have.,57.9,2
+U206,14,Everyone seems to be doing better than me.,60.77,2
+U206,15,I feel like I’ve wasted time somehow.,63.55,2
+U206,16,Met an old friend Rahul. He seemed pretty sorted.,61.22,2
+U206,17,That made me feel worse for a bit.,64.11,2
+U206,18,But he also said he was confused last year too. Didn’t expect that.,59.44,2
+U206,19,I guess not everyone has it figured out immediately.,55.77,2
+U206,20,I tried working on applications today. Small step but still.,52.33,2
+U206,21,It didn’t feel as overwhelming as before.,48.66,1
+U206,22,I think breaking things down helps a bit.,45.22,1
+U206,23,Still anxious but not frozen like before.,42.11,1
+U206,24,I feel like I can slowly figure this out.,38.88,1
+U206,25,Not there yet but at least I’ve started moving.,36.55,1
+U207,1,Doctor mentioned I should start taking it easy with my back. Didn’t think much of it at first.,26.22,1
+U207,2,But today even standing too long started hurting more than usual.,29.44,1
+U207,3,I’ve always been active so this feels… frustrating more than anything.,32.11,1
+U207,4,Skipped my usual morning walk. That didn’t feel right.,35.77,1
+U207,5,Tried doing some light stretches but stopped halfway.,38.22,1
+U207,6,I feel restless sitting around all day.,40.66,1
+U207,7,My son called and told me to rest properly. I brushed it off.,42.55,1
+U207,8,I don’t like feeling dependent on people.,45.12,1
+U207,9,Even small movements feel like a reminder that something’s off.,48.77,2
+U207,10,I stayed inside the whole day again. Didn’t feel like going out.,51.22,2
+U207,11,There’s this quiet frustration building up.,53.88,2
+U207,12,I snapped at my wife today over something small. Felt bad after.,55.33,2
+U207,13,I think I’m more affected by this than I thought.,58.44,2
+U207,14,Everything feels slower now. Even my thoughts.,60.77,2
+U207,15,I miss how things used to feel normal without effort.,63.11,2
+U207,16,Doctor said recovery will take time. I didn’t like hearing that.,65.55,2
+U207,17,I feel stuck in this phase where I can’t do much but wait.,68.88,2
+U207,18,I avoided meeting friends today. Didn’t want to explain.,70.44,3
+U207,19,It’s not just the pain. It’s everything around it.,72.77,3
+U207,20,I feel like I’m slowly shrinking into a smaller version of myself.,75.12,3
+U207,21,My wife tried to cheer me up. I didn’t respond much.,77.55,3
+U207,22,I don’t feel like talking most of the time anymore.,79.88,3
+U207,23,This isn’t how I imagined things slowing down.,82.11,3
+U207,24,I feel… limited in ways I’m not used to.,84.44,3
+U207,25,I don’t know how long it’ll take to feel like myself again.,86.77,3
+U208,1,Started freelancing full-time this month. Feels exciting but also uncertain.,24.11,1
+U208,2,I like the flexibility but there’s this constant pressure to find work.,27.33,1
+U208,3,Spent most of the day pitching to clients. No responses yet.,30.55,1
+U208,4,I keep refreshing my inbox more than I should.,33.22,1
+U208,5,Got one reply today but it didn’t lead anywhere.,35.77,1
+U208,6,I thought I’d feel more free doing this but it’s a different kind of stress.,38.44,1
+U208,7,Worked late into the night trying to improve my portfolio.,40.88,1
+U208,8,I feel tired but I can’t slow down.,43.55,1
+U208,9,Money thoughts are creeping in more often now.,46.22,1
+U208,10,I calculated my savings today. That didn’t help.,48.77,2
+U208,11,I feel like I need to land something soon.,50.33,2
+U208,12,Skipped meals without realizing. Just kept working.,52.66,2
+U208,13,I’m starting to feel the pressure physically now.,55.22,2
+U208,14,A friend Mehul said I should take breaks. I laughed it off.,57.44,2
+U208,15,I don’t think I can afford to relax yet.,59.88,2
+U208,16,I feel constantly “on edge” even when I’m not working.,62.11,2
+U208,17,Finally got a small project today. Felt relieved for a moment.,58.77,2
+U208,18,Started working on it immediately. Didn’t want to waste time.,56.33,2
+U208,19,It felt good to actually be doing something concrete.,53.44,2
+U208,20,I realized I might’ve been overthinking some of this.,50.22,2
+U208,21,Still uncertain but not as panicked as before.,47.11,1
+U208,22,I think I need to pace myself better.,44.55,1
+U208,23,Work came in again today. Not huge but something.,41.33,1
+U208,24,I feel a bit more stable now than last week.,38.22,1
+U208,25,Still a long way to go but I don’t feel like I’m sinking anymore.,35.77,1
+U209,1,Shifted to a new city for work. Everything feels unfamiliar.,27.55,1
+U209,2,The apartment is nice but it doesn’t feel like home yet.,30.11,1
+U209,3,I don’t know anyone here. That part is hitting harder than I expected.,33.44,1
+U209,4,Work keeps me busy but evenings feel long.,36.22,1
+U209,5,Ordered food again. Haven’t cooked since I moved.,38.77,1
+U209,6,I thought I’d explore the city but I just stayed in.,40.55,1
+U209,7,Called my sister today. That helped a bit.,37.88,1
+U209,8,But once the call ended it felt quiet again.,41.33,1
+U209,9,I miss familiar places more than I thought I would.,44.66,1
+U209,10,Work was stressful today. Didn’t have the energy for anything after.,47.11,2
+U209,11,I feel like I’m just going through the motions here.,49.77,2
+U209,12,I don’t feel connected to anything around me yet.,52.22,2
+U209,13,Tried going out for a walk but came back early.,54.88,2
+U209,14,I keep thinking maybe this move was a mistake.,57.33,2
+U209,15,I don’t feel settled at all.,59.77,2
+U209,16,Colleague invited me out. I said no without thinking.,62.11,2
+U209,17,I think I’m isolating myself without realizing it.,64.55,2
+U209,18,I feel alone even though I’m surrounded by people at work.,67.22,2
+U209,19,Forced myself to go out today. It was awkward but not terrible.,63.44,2
+U209,20,Talked to someone briefly. Small step I guess.,60.11,2
+U209,21,I might try that again tomorrow.,57.77,2
+U209,22,I feel slightly more comfortable stepping outside now.,54.33,2
+U209,23,Still not “home” but not as foreign as before.,50.88,2
+U209,24,I think it’ll take time to adjust here.,47.55,1
+U209,25,Not easy but not impossible either.,44.22,1
+U210,1,Been staying up late gaming again. Didn’t think much of it at first just felt like unwinding.,26.33,1
+U210,2,Slept at 4am. Woke up feeling off but ignored it.,29.11,1
+U210,3,Skipped breakfast again. Not really hungry these days.,32.44,1
+U210,4,I keep telling myself I’ll fix the schedule tomorrow.,35.22,1
+U210,5,Work felt harder today. Couldn’t focus properly.,38.77,1
+U210,6,I ended up gaming again instead of finishing tasks.,41.55,1
+U210,7,It’s starting to feel less like a choice and more like a habit I can’t break.,44.88,1
+U210,8,Missed a deadline today. That hasn’t happened before.,47.33,2
+U210,9,I told my manager it was a “technical issue.” Didn’t feel great lying.,50.77,2
+U210,10,I feel tired all the time now but still can’t sleep properly.,53.11,2
+U210,11,Skipped a meeting today. Just didn’t log in.,55.44,2
+U210,12,I feel like I’m slipping and watching it happen at the same time.,58.88,2
+U210,13,Ordered food again. Haven’t cooked in days.,61.22,2
+U210,14,I don’t really go outside anymore unless I have to.,63.77,2
+U210,15,Everything feels blurred together. Nights days… doesn’t matter.,66.11,2
+U210,16,I thought gaming was helping me relax but now it just feels like escape.,68.55,2
+U210,17,I don’t even enjoy it that much anymore honestly.,70.88,3
+U210,18,I just keep doing it because I don’t want to deal with anything else.,73.22,3
+U210,19,Missed another task today. Didn’t even react this time.,75.77,3
+U210,20,I feel disconnected from everything outside this room.,78.11,3
+U210,21,My friend Karan called. I didn’t pick up.,80.55,3
+U210,22,I don’t know how I let things get this bad.,82.88,3
+U210,23,I keep thinking I’ll reset everything tomorrow. I never do.,85.11,3
+U210,24,It’s like I’m stuck in this loop I can’t step out of.,87.44,3
+U210,25,I don’t feel in control anymore.,89.77,3
+U211,1,Another argument at home today. It started small but escalated fast.,30.22,1
+U211,2,I feel like no one really listens to what I’m saying.,33.44,1
+U211,3,My brother made a comment and I snapped harder than I should have.,36.11,1
+U211,4,It’s becoming a pattern now. Small things turning into big fights.,39.55,1
+U211,5,I stayed in my room most of the day after that.,42.22,1
+U211,6,Mom tried to talk but I avoided her.,45.88,1
+U211,7,I feel angry most of the time lately even when nothing is happening.,48.33,2
+U211,8,It’s exhausting feeling like this constantly.,50.77,2
+U211,9,I replay arguments in my head like I’m trying to win them again.,53.11,2
+U211,10,I don’t even remember what started half of these fights anymore.,55.44,2
+U211,11,I feel disconnected from everyone at home now.,58.22,2
+U211,12,We barely talk unless it turns into something negative.,60.88,2
+U211,13,I thought about leaving the house for a few days.,63.33,2
+U211,14,I feel like I don’t belong here sometimes.,65.77,2
+U211,15,Even meals feel tense. No one really talks.,68.22,2
+U211,16,I stayed out longer today just to avoid going back.,70.66,3
+U211,17,But even outside I didn’t feel better.,72.11,3
+U211,18,I feel like I carry this frustration everywhere now.,74.55,3
+U211,19,I don’t even want to explain how I feel anymore.,76.88,3
+U211,20,It’s easier to just stay quiet or leave.,79.22,3
+U211,21,My brother tried to talk today. I shut it down immediately.,81.55,3
+U211,22,I don’t know how to fix this anymore.,83.88,3
+U211,23,It feels too far gone to go back to normal.,85.44,3
+U211,24,I feel stuck in this constant tension.,87.11,3
+U211,25,I don’t feel at peace anywhere right now.,89.55,3
+U212,1,Work has been intense lately but I thought I could handle it.,28.11,1
+U212,2,Deadlines are stacking up faster than I expected.,31.44,1
+U212,3,I’ve been skipping breaks just to keep up.,34.22,1
+U212,4,I feel productive but also constantly rushed.,37.55,1
+U212,5,Slept late again thinking about unfinished work.,40.88,1
+U212,6,I woke up already feeling tired.,43.22,1
+U212,7,I keep pushing through but it’s getting harder.,46.77,2
+U212,8,I feel like I can’t slow down even for a moment.,49.33,2
+U212,9,Everything feels urgent all the time.,52.11,2
+U212,10,I made a mistake today because I rushed something.,54.88,2
+U212,11,That just made me more anxious about everything else.,57.22,2
+U212,12,I feel like I’m running but not getting anywhere.,60.44,2
+U212,13,I skipped lunch again without noticing.,62.77,2
+U212,14,I feel physically drained now not just mentally.,65.11,2
+U212,15,I thought about taking a break but couldn’t bring myself to.,67.44,2
+U212,16,I feel guilty even thinking about slowing down.,69.88,2
+U212,17,Everything feels heavy now even simple tasks.,72.22,3
+U212,18,I can’t focus properly anymore.,74.55,3
+U212,19,I just stare at the screen sometimes.,76.88,3
+U212,20,I don’t feel productive anymore just exhausted.,79.11,3
+U212,21,My colleague Priya asked if I’m okay. I said yes.,81.44,3
+U212,22,I don’t think I’m okay though.,83.77,3
+U212,23,I feel like I’ve burned out completely.,85.11,3
+U212,24,I don’t even know how to recover from this.,87.55,3
+U212,25,I feel empty and tired at the same time.,89.88,3
+U213,1,Started preparing for the exam again today. Feels like I’ve been doing this forever.,27.11,1
+U213,2,I thought I’d feel more confident by now but I don’t.,30.44,1
+U213,3,I keep forgetting things I already studied before.,33.22,1
+U213,4,It’s frustrating going over the same topics again and again.,36.55,1
+U213,5,My friend Riya said I’m overthinking it. Maybe she’s right.,34.88,1
+U213,6,But when I sit down to study my mind just drifts.,38.11,1
+U213,7,I checked past papers today and felt completely unprepared.,41.77,1
+U213,8,I don’t think I’m ready for this at all.,44.33,1
+U213,9,I tried to push through but ended up rereading the same page.,47.88,2
+U213,10,I feel stuck in this loop of trying and not getting anywhere.,50.22,2
+U213,11,Even breaks don’t feel relaxing anymore.,52.66,2
+U213,12,I keep comparing myself to others who seem more prepared.,55.11,2
+U213,13,Riya said I’ve improved but I don’t see it.,57.44,2
+U213,14,I feel like I’m running out of time now.,60.22,2
+U213,15,Slept poorly again. Dreamt about failing.,62.55,2
+U213,16,I don’t even feel motivated to try today.,65.11,2
+U213,17,I skipped studying completely. Just couldn’t face it.,67.88,2
+U213,18,I feel guilty but also too tired to fix it.,70.33,3
+U213,19,I keep thinking maybe I’m just not capable enough.,72.77,3
+U213,20,Everything feels overwhelming now even thinking about the exam.,75.22,3
+U213,21,Riya called but I didn’t pick up.,77.55,3
+U213,22,I don’t want to talk about it anymore.,79.88,3
+U213,23,I feel like I’ve already failed before even trying.,82.11,3
+U213,24,I don’t see how I recover from this mindset now.,84.44,3
+U213,25,I feel stuck and exhausted at the same time.,86.77,3
+U214,1,Got back into running this week. Felt really good actually.,18.33,0
+U214,2,I forgot how much I enjoy being outdoors.,16.88,0
+U214,3,Woke up early today without forcing it. That was new.,15.22,0
+U214,4,I feel lighter these days mentally and physically.,14.11,0
+U214,5,Met Ankit during my run. We ended up talking for a while.,13.55,0
+U214,6,That interaction stayed with me the whole day.,12.88,0
+U214,7,Work was still stressful but it didn’t hit as hard.,14.77,0
+U214,8,I handled things better than I usually do.,15.44,0
+U214,9,Skipped running today because of rain. Felt a bit off.,18.22,0
+U214,10,I didn’t realize how much it was helping until I missed it.,20.11,0
+U214,11,Work stress felt heavier again today.,23.55,0
+U214,12,I caught myself overthinking things more than usual.,25.77,1
+U214,13,I almost skipped tomorrow’s run but decided I won’t.,24.33,0
+U214,14,Went for the run today. Felt better almost immediately.,22.88,0
+U214,15,I think this routine is grounding me in a way I didn’t expect.,21.11,0
+U214,16,I still get moments where stress creeps in but it passes faster.,23.44,0
+U214,17,Talked to Ankit again. It’s nice having someone familiar around.,20.55,0
+U214,18,I feel more stable overall these days.,18.88,0
+U214,19,Not everything is perfect but I’m handling it better.,19.77,0
+U214,20,I skipped work thoughts during my run today. That felt freeing.,17.55,0
+U214,21,I think I needed this kind of balance for a long time.,16.22,0
+U214,22,I feel like I’m in control again at least more than before.,15.44,0
+U214,23,Still have stressful days but they don’t spiral anymore.,16.88,0
+U214,24,I feel steady not amazing but definitely not overwhelmed.,15.77,0
+U214,25,This feels sustainable. That’s new for me.,14.88,0
+U215,1,Started a new project at work. It’s interesting but also a bit intimidating.,26.55,1
+U215,2,I feel like there’s a lot to learn in a short time.,29.22,1
+U215,3,Spent most of the day trying to understand the system.,32.44,1
+U215,4,I kept getting stuck on small things.,35.11,1
+U215,5,I feel like I’m slower than I should be.,37.88,1
+U215,6,My manager said I’m doing fine but I don’t feel that way.,40.33,1
+U215,7,I keep doubting my approach to everything.,43.77,1
+U215,8,I had to ask for help multiple times today.,46.22,1
+U215,9,It made me feel a bit incompetent honestly.,48.88,2
+U215,10,I keep replaying those moments in my head.,51.33,2
+U215,11,I feel tense even when I’m not working.,53.77,2
+U215,12,I couldn’t relax in the evening at all.,56.11,2
+U215,13,I feel like I’m constantly behind expectations.,58.44,2
+U215,14,I thought about stepping back from the project but that’s not really an option.,60.88,2
+U215,15,I feel mentally drained already and it’s only been a couple weeks.,63.22,2
+U215,16,I made some progress today though. That felt slightly better.,60.77,2
+U215,17,I think I was being too harsh on myself earlier.,58.11,2
+U215,18,I managed to solve something on my own today.,55.44,2
+U215,19,That gave me a bit of confidence back.,52.77,2
+U215,20,I still feel pressure but it’s not as overwhelming.,50.22,2
+U215,21,I think I’m starting to understand things better now.,47.88,1
+U215,22,I’m still learning but I don’t feel completely lost anymore.,45.33,1
+U215,23,Today felt manageable. That’s a change.,42.77,1
+U215,24,I feel like I’m slowly getting back on track.,40.22,1
+U215,25,Not perfect but definitely improving.,38.55,1
+U216,1,Had my first driving lesson today. I thought I’d be excited but I was mostly nervous.,24.88,1
+U216,2,Instructor kept correcting small things. I know it’s normal but it got to me.,27.44,1
+U216,3,I stalled the car twice. Felt embarrassed even though no one else cared.,30.11,1
+U216,4,I keep replaying those mistakes in my head.,32.77,1
+U216,5,Next lesson is tomorrow and I’m already anxious about it.,35.22,1
+U216,6,I thought learning this would feel empowering not stressful.,37.88,1
+U216,7,Today went slightly better but I was tense the whole time.,34.55,1
+U216,8,Instructor said I’m improving. I don’t really believe it.,36.77,1
+U216,9,I feel like I’m slower than I should be picking this up.,39.22,1
+U216,10,I almost cancelled the next session but didn’t.,41.55,1
+U216,11,I keep comparing myself to others who seem to learn faster.,44.11,1
+U216,12,Made a bigger mistake today and froze for a second.,47.88,2
+U216,13,That moment stuck with me the whole day.,50.22,2
+U216,14,I feel like I’m not cut out for this honestly.,52.77,2
+U216,15,I thought about quitting altogether today.,55.11,2
+U216,16,But something in me didn’t want to give up completely.,53.44,2
+U216,17,Today was smoother. Not perfect but better.,49.88,2
+U216,18,I managed a full stretch without messing up badly.,46.22,1
+U216,19,That felt… good actually. Unexpected.,43.55,1
+U216,20,I think I’ve been too harsh on myself.,40.88,1
+U216,21,I’m still nervous but not as overwhelmed.,38.22,1
+U216,22,I feel like I can actually learn this if I stick with it.,35.77,1
+U216,23,Instructor said I’m getting more confident. Maybe it shows.,33.11,1
+U216,24,I still make mistakes but they don’t shake me as much.,30.44,1
+U216,25,Feels like progress now not pressure.,28.88,1
+U217,1,Been taking care of grandma more these days. She needs help with small things now.,28.11,1
+U217,2,I don’t mind it but it’s more constant than I expected.,30.77,1
+U217,3,I feel tired by the end of the day even if I didn’t do much else.,33.44,1
+U217,4,Mom said I’m doing a good job. That felt nice.,31.22,1
+U217,5,Grandma forgot my name for a second today. That hit harder than I thought.,35.88,1
+U217,6,I didn’t react but it stayed with me.,38.11,1
+U217,7,I feel a bit heavier emotionally these days.,41.55,1
+U217,8,It’s not sadness exactly just something sitting in the background.,43.77,1
+U217,9,I haven’t been going out much lately.,46.22,1
+U217,10,Friends asked me to meet up. I said maybe next time.,48.55,2
+U217,11,I feel like I’m slowly disconnecting from everything else.,50.88,2
+U217,12,Some days feel longer than they should.,53.11,2
+U217,13,I snapped at mom today. Felt bad immediately after.,55.44,2
+U217,14,I think I’m more overwhelmed than I admit.,57.88,2
+U217,15,I don’t really talk about this with anyone.,60.22,2
+U217,16,But today grandma smiled and recognized me again.,55.33,2
+U217,17,That moment stayed with me the whole day.,51.44,2
+U217,18,I felt lighter for a bit.,48.77,2
+U217,19,I think I needed that reminder.,45.22,1
+U217,20,Still tired but not as drained as before.,42.55,1
+U217,21,I stepped out for a short walk today.,39.88,1
+U217,22,That helped more than I expected.,37.11,1
+U217,23,I think I need to balance this better.,34.77,1
+U217,24,It’s still hard but not as heavy as last week.,32.22,1
+U217,25,I feel like I’m adjusting slowly.,29.88,1
+U218,1,Started learning guitar recently. Fingers hurt but it’s kind of fun.,20.55,0
+U218,2,I’m terrible at it right now but I didn’t expect to be good.,22.11,0
+U218,3,Watched a few tutorials today. Feels doable.,24.33,0
+U218,4,I like having something new to focus on.,23.77,0
+U218,5,Work was stressful but this helped take my mind off it.,26.44,1
+U218,6,I messed up the chords repeatedly today. Got annoyed.,29.11,1
+U218,7,I almost stopped midway but kept going.,27.88,1
+U218,8,I feel impatient with myself sometimes.,30.55,1
+U218,9,I keep expecting faster progress than what’s realistic.,32.22,1
+U218,10,I skipped practice today. Didn’t feel like it.,34.77,1
+U218,11,That made me feel slightly guilty for some reason.,36.11,1
+U218,12,Work stress has been higher this week.,38.88,1
+U218,13,I feel more tense overall even outside work.,41.22,1
+U218,14,Picked up the guitar again today. Felt awkward at first.,39.55,1
+U218,15,But after a while it felt calming again.,36.88,1
+U218,16,I think I needed that break earlier.,34.22,1
+U218,17,I’m not as frustrated as before now.,31.55,1
+U218,18,I actually played something that sounded decent today.,28.77,1
+U218,19,That felt surprisingly rewarding.,26.11,0
+U218,20,I think I’m starting to enjoy the process more than the result.,24.55,0
+U218,21,Work is still stressful but it doesn’t spill over as much.,26.77,0
+U218,22,I feel more balanced than last week.,25.22,0
+U218,23,Not perfect but definitely better.,24.11,0
+U218,24,I like having something that grounds me a bit.,22.88,0
+U218,25,Feels like a small but meaningful change.,21.55,0
+U219,1,Started helping out at the family shop this week. It’s been a while since I’ve done this regularly.,26.44,1
+U219,2,There’s a lot to keep track of. I forgot how busy it gets.,29.11,1
+U219,3,Customers kept coming in nonstop today. Felt overwhelming at times.,32.77,1
+U219,4,Dad expects me to pick things up quickly. I’m trying but it’s not easy.,35.22,1
+U219,5,I made a mistake with a bill today. He didn’t say much but I could tell.,37.88,1
+U219,6,I keep thinking about that moment.,40.55,1
+U219,7,I feel like I’m slowing things down instead of helping.,43.11,1
+U219,8,I stayed quiet most of the day just doing what I was told.,45.77,1
+U219,9,I don’t feel confident handling things on my own yet.,48.22,2
+U219,10,I keep double checking everything. It’s exhausting.,50.88,2
+U219,11,Dad corrected me again today. Not harsh but enough.,53.44,2
+U219,12,I feel like I’m not meeting expectations.,55.77,2
+U219,13,I thought I’d get used to it by now.,58.11,2
+U219,14,Instead I feel more unsure each day.,60.44,2
+U219,15,I didn’t talk much during lunch.,62.88,2
+U219,16,It’s easier to just stay quiet than risk messing up again.,65.22,2
+U219,17,I feel tense even before the shop opens.,67.55,2
+U219,18,I almost didn’t go today.,69.88,2
+U219,19,But I did. Didn’t feel any better though.,72.11,3
+U219,20,I don’t feel like I belong there right now.,74.44,3
+U219,21,I keep thinking maybe I’m just not good at this.,76.88,3
+U219,22,I don’t want to disappoint him but it feels inevitable.,79.11,3
+U219,23,I feel stuck between trying and failing.,81.44,3
+U219,24,I don’t know how to improve from here.,83.77,3
+U219,25,I feel drained before the day even starts now.,86.11,3
+U220,1,Started volunteering at the animal shelter this week. Didn’t expect it to affect me this much.,22.33,0
+U220,2,Some of the dogs are really friendly but others seem scared all the time.,25.11,1
+U220,3,I keep thinking about their stories even after I leave.,28.44,1
+U220,4,One dog kept following me around today. That stuck with me.,30.77,1
+U220,5,I feel attached faster than I expected.,33.22,1
+U220,6,It’s rewarding but also emotionally heavy.,35.88,1
+U220,7,I saw one get adopted today. That felt really good.,32.11,1
+U220,8,But another one has been there for months. That part stays with me.,36.55,1
+U220,9,I feel like I carry their moods with me after I leave.,39.22,1
+U220,10,I’ve been quieter at home lately.,41.88,1
+U220,11,Friends asked me to hang out but I said I was busy.,44.33,1
+U220,12,I don’t really feel like explaining why I’m tired.,46.77,2
+U220,13,It’s not physical tiredness. It’s something else.,49.22,2
+U220,14,I keep thinking about things I can’t control.,51.66,2
+U220,15,That’s frustrating in a different way.,53.88,2
+U220,16,But today I spent extra time with that same dog. It helped.,49.44,2
+U220,17,I think small moments matter more than I realized.,46.77,2
+U220,18,I still feel heavy sometimes but not constantly.,43.22,1
+U220,19,I’m starting to understand my limits better.,40.11,1
+U220,20,I don’t have to carry everything with me.,37.44,1
+U220,21,I stayed a bit less time today and felt okay about it.,34.88,1
+U220,22,I think I’m learning how to balance this.,32.55,1
+U220,23,Still emotional but not overwhelmed like before.,30.22,1
+U220,24,I feel more stable than last week.,28.77,1
+U220,25,This feels manageable now.,26.44,1
+U221,1,Been trying to fix my sleep schedule again. It’s always harder than I expect.,24.11,1
+U221,2,Went to bed early but couldn’t fall asleep.,27.55,1
+U221,3,I just lay there thinking about random things.,30.22,1
+U221,4,Woke up tired anyway.,32.88,1
+U221,5,I feel off the whole day when sleep is bad.,35.44,1
+U221,6,I tried avoiding screens tonight. Didn’t help much.,38.11,1
+U221,7,I’m getting frustrated with this cycle.,40.77,1
+U221,8,I keep telling myself I’ll fix it properly this time.,43.22,1
+U221,9,But I’ve said that before.,45.88,1
+U221,10,Stayed up late again today. Didn’t even notice the time.,48.44,2
+U221,11,I feel like I’m sabotaging myself somehow.,50.88,2
+U221,12,I can’t focus properly during the day now.,53.22,2
+U221,13,Everything feels slightly harder than it should.,55.77,2
+U221,14,I’m more irritable than usual too.,58.11,2
+U221,15,I snapped at someone today for no real reason.,60.44,2
+U221,16,I feel stuck in this loop of bad sleep and worse days.,62.88,2
+U221,17,I forced myself to wake up early today.,58.22,2
+U221,18,Felt terrible at first but slightly better later.,55.11,2
+U221,19,I think consistency might actually help here.,52.44,2
+U221,20,I tried sticking to a routine tonight.,49.88,2
+U221,21,Still not perfect but I fell asleep faster.,46.33,1
+U221,22,I feel slightly more functional today.,43.77,1
+U221,23,Not fully fixed but improving slowly.,41.22,1
+U221,24,I think I’m getting out of this pattern.,38.88,1
+U221,25,Feels like progress even if it’s small.,36.44,1
+U222,1,Started learning how to cook properly this week. Felt kind of nice doing something from scratch.,21.44,0
+U222,2,First attempt didn’t go great but it was still fun.,23.11,0
+U222,3,I burned something today. Didn’t expect it to annoy me this much.,26.22,1
+U222,4,I think I’m more impatient than I thought.,28.88,1
+U222,5,Watched a few videos to improve. Felt motivated again.,25.77,1
+U222,6,Tried again and it turned out… okay-ish.,27.33,1
+U222,7,Still not great but definitely better than before.,29.55,1
+U222,8,I feel like I should be improving faster though.,32.11,1
+U222,9,I keep comparing my results to what I see online.,34.77,1
+U222,10,That kind of took the fun out of it today.,37.22,1
+U222,11,I didn’t feel like cooking tonight.,39.88,1
+U222,12,Ordered food instead. Felt slightly guilty.,42.11,1
+U222,13,I think I lost the excitement I had earlier.,44.55,1
+U222,14,I’m overthinking something that was supposed to be simple.,47.22,2
+U222,15,I almost decided to stop trying altogether.,49.77,2
+U222,16,But I gave it another shot today anyway.,46.88,2
+U222,17,It went better than expected actually.,43.55,1
+U222,18,I think I just needed to slow down a bit.,40.22,1
+U222,19,Enjoyed the process more today instead of judging it.,37.88,1
+U222,20,I’m starting to get comfortable with making mistakes.,34.44,1
+U222,21,It’s not perfect but it’s mine I guess.,32.11,1
+U222,22,I feel more relaxed doing this now.,29.88,1
+U222,23,It’s becoming something I look forward to again.,27.44,1
+U222,24,Feels like I found the right pace finally.,25.22,0
+U222,25,This feels sustainable now not stressful.,23.77,0
+U223,1,Started noticing I’m spending way too much time on my phone lately.,27.11,1
+U223,2,I check it without even thinking now.,29.44,1
+U223,3,It’s like a reflex at this point.,31.77,1
+U223,4,I tried putting it away for a while but picked it up again within minutes.,34.22,1
+U223,5,I feel distracted all the time now.,36.88,1
+U223,6,Even when I’m doing something else I’m thinking about checking it.,39.55,1
+U223,7,I stayed up late scrolling again.,42.11,1
+U223,8,Woke up tired and immediately checked notifications.,44.77,1
+U223,9,I don’t feel focused on anything anymore.,47.33,2
+U223,10,I tried reading today but couldn’t get past a few pages.,49.88,2
+U223,11,My attention span feels broken.,52.44,2
+U223,12,I feel restless when I’m not on my phone.,55.11,2
+U223,13,I think this is affecting me more than I realized.,57.77,2
+U223,14,I feel constantly overstimulated.,60.22,2
+U223,15,I tried turning off notifications today.,56.88,2
+U223,16,That actually helped a bit.,53.44,2
+U223,17,I didn’t check my phone for an hour straight.,50.11,2
+U223,18,That felt weird but also kind of freeing.,47.77,2
+U223,19,I think I can control this if I try properly.,44.55,1
+U223,20,I started setting small limits for myself.,41.22,1
+U223,21,I still slip sometimes but it’s not constant now.,38.88,1
+U223,22,I feel more present than I did last week.,35.44,1
+U223,23,I think I’m slowly breaking the habit.,32.77,1
+U223,24,Still not perfect but definitely improving.,30.11,1
+U223,25,I feel more in control now than before.,28.44,1
+U224,1,Had a presentation today at work. I was nervous but it went okay.,29.11,1
+U224,2,People said it was good but I keep thinking about what I could’ve done better.,31.44,1
+U224,3,I replay small mistakes more than the parts that went well.,33.77,1
+U224,4,I feel like I didn’t explain things clearly enough.,36.22,1
+U224,5,I keep thinking others probably noticed the flaws too.,38.88,1
+U224,6,Even positive feedback doesn’t fully register.,41.55,1
+U224,7,I feel tense thinking about the next presentation already.,44.11,1
+U224,8,I avoid speaking up in meetings now.,46.77,2
+U224,9,I don’t want to draw attention to myself.,49.22,2
+U224,10,I feel like I’m being judged more than I probably am.,51.88,2
+U224,11,I keep comparing myself to others who seem more confident.,54.44,2
+U224,12,I feel like I don’t belong in these discussions sometimes.,57.11,2
+U224,13,I stayed quiet again today.,59.77,2
+U224,14,I don’t feel comfortable sharing ideas anymore.,62.22,2
+U224,15,I think I’ve lost some confidence recently.,64.88,2
+U224,16,A colleague mentioned they liked my input last time.,60.44,2
+U224,17,That surprised me honestly.,57.11,2
+U224,18,Maybe I’m being too critical of myself.,54.77,2
+U224,19,I spoke up once today. It wasn’t perfect but it was something.,52.22,2
+U224,20,I didn’t feel as anxious afterward.,49.88,2
+U224,21,I think I’m slowly rebuilding that confidence.,47.33,1
+U224,22,Still hesitant but not completely silent anymore.,44.77,1
+U224,23,I feel like I can improve from here.,42.11,1
+U224,24,It doesn’t feel as intimidating as before.,39.55,1
+U224,25,Not confident yet but getting there.,37.88,1
